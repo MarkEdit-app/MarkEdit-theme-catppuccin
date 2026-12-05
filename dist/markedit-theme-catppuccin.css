@@ -88,7 +88,7 @@
     --markedit-markdown-link-destination-color: #1e66f5;
     --markedit-markdown-inline-code-color: #4c4f69;
     --markedit-markdown-inline-code-text-shadow: none;
-    --markedit-markdown-inline-code-background-color: #ccd0da;
+    --markedit-markdown-inline-code-background-color: rgba(6, 21, 65, 0.2);
     --markedit-markdown-divider-color: #4c4f69;
     --markedit-markdown-divider-text-shadow: none;
     --markedit-markdown-code-info-color: #1e66f5;
@@ -227,7 +227,7 @@
     --markedit-markdown-link-destination-color: #89b4fa;
     --markedit-markdown-inline-code-color: #cdd6f4;
     --markedit-markdown-inline-code-text-shadow: none;
-    --markedit-markdown-inline-code-background-color: #313244;
+    --markedit-markdown-inline-code-background-color: rgba(157, 163, 193, 0.2);
     --markedit-markdown-divider-color: #cdd6f4;
     --markedit-markdown-divider-text-shadow: none;
     --markedit-markdown-code-info-color: #89b4fa;
